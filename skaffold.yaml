@@ -21,7 +21,6 @@ deploy:
   helm:
     releases:
       - name: how-orc-bot
-        namespace: how-orc-bot
         chartPath: helm
         valuesFiles:
           - helm/values.yaml

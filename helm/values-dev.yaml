@@ -1,17 +1,13 @@
-service:
-  port: 8843
 httpRoute:
-  enabled: false
+  enabled: true
   parentRefs:
-    - name: default-namespace-gateway
-      sectionName: webhook
+    - name: eg
+      sectionName: http
   rules:
     - matches:
         - path:
             type: PathPrefix
             value: /
-image:
-  pullPolicy: Never
 env:
   - name: TELOXIDE_TOKEN
     valueFrom:
