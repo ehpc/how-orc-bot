@@ -22,7 +22,7 @@ jobs:
           cargo +1.91.0 update -p openssl@0.10.75 --precise 0.10.80
           cargo +1.91.0 update -p rand@0.8.5 --precise 0.8.6
           cargo +1.91.0 update -p rand@0.9.2 --precise 0.9.3
-          cargo +1.91.0 update -p time@0.3.44 --precise 0.3.47
+          cargo +1.91.0 update -p time --precise 0.3.47
           cargo +1.91.0 update -p bytes@1.10.1 --precise 1.11.1
       - name: Commit generated lockfile
         env:
